@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LogoCraft - Designer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="logo">
+        🎨 LogoCraft
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">Home</a>
+        <a href="templates.html">Templates</a>
+        <a href="about.html">About</a>
+
+    </nav>
+
+
+</header>
+
+
+
+
+
+<section class="designer-container">
+
+
+
+<!-- TOOL PANEL -->
+
+<div class="tools-panel">
+
+
+<h2>Create Your Logo</h2>
+
+
+
+<div class="input-group">
+
+<label>Company Name</label>
+
+<input 
+type="text"
+id="companyName"
+placeholder="Enter your brand name"
+oninput="updateLogo()">
+
+</div>
+
+
+
+
+<div class="input-group">
+
+<label>Tagline</label>
+
+<input 
+type="text"
+id="tagline"
+placeholder="Enter tagline"
+oninput="updateLogo()">
+
+</div>
+
+
+
+
+
+<div class="input-group">
+
+<label>Primary Color</label>
+
+<input 
+type="color"
+id="primaryColor"
+value="#6c63ff"
+oninput="updateLogo()">
+
+</div>
+
+
+
+
+<div class="input-group">
+
+<label>Secondary Color</label>
+
+<input 
+type="color"
+id="secondaryColor"
+value="#ff6584"
+oninput="updateLogo()">
+
+</div>
+
+
+
+
+
+<div class="input-group">
+
+<label>Font Style</label>
+
+<select id="fontStyle" onchange="updateLogo()">
+
+
+<option value="Poppins">
+Poppins
+</option>
+
+
+<option value="Arial">
+Arial
+</option>
+
+
+<option value="Georgia">
+Georgia
+</option>
+
+
+<option value="Verdana">
+Verdana
+</option>
+
+
+<option value="Courier New">
+Courier New
+</option>
+
+
+</select>
+
+</div>
+
+
+
+
+
+
+
+<div class="input-group">
+
+
+<label>Logo Shape</label>
+
+
+<select id="logoStyle" onchange="changeStyle()">
+
+
+
+<option value="circle">
+Circle
+</option>
+
+
+<option value="square">
+Square
+</option>
+
+
+<option value="rounded">
+Rounded
+</option>
+
+
+<option value="none">
+Minimal
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<h3>Select Icon</h3>
+
+
+
+<div class="icons">
+
+
+<button onclick="changeIcon('🚀')">
+🚀
+</button>
+
+
+<button onclick="changeIcon('⭐')">
+⭐
+</button>
+
+
+<button onclick="changeIcon('💡')">
+💡
+</button>
+
+
+<button onclick="changeIcon('🔥')">
+🔥
+</button>
+
+
+<button onclick="changeIcon('🌎')">
+🌎
+</button>
+
+
+<button onclick="changeIcon('🎯')">
+🎯
+</button>
+
+
+</div>
+
+
+
+
+<button class="generate-btn" onclick="downloadLogo()">
+
+Download Logo
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- PREVIEW -->
+
+
+<div class="preview-section">
+
+
+<h2>Live Preview</h2>
+
+
+
+<div class="preview-card" id="logoBox">
+
+
+
+<div class="preview-icon" id="logoIcon">
+
+🚀
+
+</div>
+
+
+
+
+<h1 id="previewName">
+
+Your Brand
+
+</h1>
+
+
+
+<p id="previewTagline">
+
+Your tagline goes here
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+<div class="tips">
+
+
+<h3>
+Design Tips
+</h3>
+
+
+<p>
+✔ Keep your logo simple
+</p>
+
+
+<p>
+✔ Use matching colors
+</p>
+
+
+<p>
+✔ Make it memorable
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+<!-- DOWNLOAD LIBRARY -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+
+<!-- MAIN SCRIPT -->
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>

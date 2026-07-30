@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LogoCraft - Templates</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+
+<header class="navbar">
+
+
+<div class="logo">
+🎨 LogoCraft
+</div>
+
+
+
+<nav>
+
+<a href="index.html">
+Home
+</a>
+
+<a href="designer.html">
+Designer
+</a>
+
+<a href="about.html">
+About
+</a>
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+<section class="templates-page">
+
+
+<h1>
+Choose Your Logo Template
+</h1>
+
+
+<p>
+Select a style and customize it in the designer
+</p>
+
+
+
+
+
+
+<div class="template-grid">
+
+
+
+
+
+<div class="template-card">
+
+
+<div class="template-logo tech">
+
+🚀
+
+</div>
+
+
+<h2>
+TechNova
+</h2>
+
+
+<p>
+Modern technology style
+</p>
+
+
+<button onclick="useTemplate('🚀','TechNova')">
+Use Template
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="template-card">
+
+
+<div class="template-logo creative">
+
+⭐
+
+</div>
+
+
+<h2>
+Creative Studio
+</h2>
+
+
+<p>
+Creative and artistic branding
+</p>
+
+
+<button onclick="useTemplate('⭐','Creative Studio')">
+Use Template
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="template-card">
+
+
+<div class="template-logo business">
+
+💡
+
+</div>
+
+
+<h2>
+Bright Ideas
+</h2>
+
+
+<p>
+Smart business identity
+</p>
+
+
+<button onclick="useTemplate('💡','Bright Ideas')">
+Use Template
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="template-card">
+
+
+<div class="template-logo gaming">
+
+🎯
+
+</div>
+
+
+<h2>
+Game Zone
+</h2>
+
+
+<p>
+Fun gaming inspired logo
+</p>
+
+
+<button onclick="useTemplate('🎯','Game Zone')">
+Use Template
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="template-card">
+
+
+<div class="template-logo nature">
+
+🌎
+
+</div>
+
+
+<h2>
+Eco World
+</h2>
+
+
+<p>
+Natural and clean design
+</p>
+
+
+<button onclick="useTemplate('🌎','Eco World')">
+Use Template
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="template-card">
+
+
+<div class="template-logo fire">
+
+🔥
+
+</div>
+
+
+<h2>
+Power Brand
+</h2>
+
+
+<p>
+Bold and energetic style
+</p>
+
+
+<button onclick="useTemplate('🔥','Power Brand')">
+Use Template
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<script>
+
+
+function useTemplate(icon,name){
+
+
+localStorage.setItem(
+"selectedIcon",
+icon
+);
+
+
+localStorage.setItem(
+"selectedName",
+name
+);
+
+
+
+window.location.href="designer.html";
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
